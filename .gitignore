@@ -1,0 +1,22 @@
+# Ficheiros de compilação Microchip / Atmel Studio (AVR)
+Debug/
+Release/
+*.hex
+*.eep
+*.lss
+*.map
+*.elf
+*.o
+*.d
+*.obj
+*.srec
+*.tmp
+*.atsuo
+*.suo
+*.user
+.vs/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
